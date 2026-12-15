@@ -1,0 +1,12 @@
+StoreID,City,employees,absent_hours,absence_rate_percent,average_hours,employees_80_plus_hours
+ST10,Regina,30,2744,5.09,91.5,12
+ST09,Brandon,40,2472,3.33,61.8,16
+ST08,Winnipeg,81,4724,2.99,58.3,14
+ST11,Saskatoon,22,1072,2.62,48.7,5
+ST06,Victoria,76,3608,2.6,47.5,14
+ST05,Surrey,152,7424,2.58,48.8,29
+ST04,Vancouver,187,8388,2.43,44.9,28
+ST07,Kelowna,93,3924,2.4,42.2,15
+ST03,Red Deer,91,3840,2.29,42.2,12
+ST02,Edmonton,203,8496,2.26,42.1,31
+ST01,Calgary,225,9292,2.22,41.5,39
